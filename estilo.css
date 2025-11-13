@@ -1,0 +1,470 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Helvetica;
+  font-size: 16px;
+  line-height: 24px;
+  color: #333;
+}
+.ancho {
+  width: 1200px;
+  margin: auto;
+  border: 1px red solid;
+}
+.margen {
+  padding: 15px;
+}
+.centrar {
+  text-align: center;
+}
+.contenedor_inicio {
+  padding: 7px;
+  width: 1200px;
+  text-align: center;
+  margin: auto;
+  background-color: #e2eaf3;
+}
+.contenedor_email {
+  width: 840px;
+  vertical-align: top;
+  display: inline-block;
+  text-align: left;
+}
+.contenedor_telefono {
+  width: 200px;
+  vertical-align: top;
+  display: inline-block;
+  text-align: right;
+}
+.contenedor_cabecera {
+  padding: 7px;
+  width: 1200px;
+  text-align: center;
+  margin: auto;
+}
+.contenedor_logo {
+  width: 300px;
+  display: inline-block;
+  vertical-align: middle;
+  text-align: left;
+}
+.contenedor_logo img {
+  width: 200px;
+}
+.contenedor_menu {
+  padding: 10px;
+  width: 800px;
+  display: inline-block;
+  vertical-align: middle;
+  text-align: right;
+}
+.links {
+  text-decoration: none;
+  padding: 10px 10px;
+  display: inline-block;
+  vertical-align: middle;
+  font-size: 16px;
+  color: #333;
+  margin-right: 10px;
+}
+.links:hover {
+  font-weight: bold;
+  color: #333;
+}
+.contenedor_menu a:last-child {
+  margin-right: 0px;
+}
+
+.btn_1 {
+  background-color: #ff4e00;
+  color: white;
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 30px;
+  padding: 10px 40px;
+  font-weight: bold;
+}
+
+.contenedor_marketon {
+  background-color: #fc7d11;
+  width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+.contenedor_imagen {
+  width: 560px;
+  vertical-align: middle;
+  display: inline-block;
+  text-align: center;
+  padding: 40px;
+}
+.contenedor_imagen img {
+  width: 400px;
+}
+.contenedor_search {
+  width: 560px;
+  vertical-align: top;
+  display: inline-block;
+  text-align: left;
+}
+.tituloprincipal {
+  padding-top: 50px;
+  font-size: 50px;
+  color: white;
+  line-height: 1;
+}
+
+.titulosecundario {
+  font-weight: bold;
+  font-size: 26px;
+  color: white;
+  line-height: 27px;
+}
+.parrafo {
+  color: white;
+  font-size: 16px;
+}
+
+.btn-blanco {
+  font-weight: bold;
+  background-color: white;
+  border-radius: 30px;
+  color: #333;
+  padding: 10px 24px;
+  text-decoration: none;
+  display: inline-block;
+}
+.contenedor_seo {
+  width: 1200px;
+  background-color: #e2eaf3;
+  margin: auto;
+  text-align: center;
+  height: 500px;
+}
+.seo_video {
+  width: 560px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+}
+.video {
+  width: 90%;
+  height: 300px;
+  border-radius: 10px;
+}
+.contenedor_details {
+  width: 560px;
+  vertical-align: middle;
+  display: inline-block;
+  text-align: left;
+  padding-top: 20px;
+}
+.parrafo1 {
+  color: #2db7f4;
+  font-weight: bold;
+  font-size: 16px;
+}
+.titulosecundario1 {
+  font-weight: bold;
+  font-size: 40px;
+}
+.btn-naranga {
+  font-weight: bold;
+  background-color: #ff4e00;
+  border-radius: 30px;
+  color: white;
+  padding: 10px 24px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.contenedor_why {
+  width: 1200px;
+  text-align: center;
+  margin: auto;
+}
+
+.contenedor_tarjeta {
+  width: 340px;
+  border: 4px #e2eaf3 solid;
+  vertical-align: top;
+  display: inline-block;
+  margin: 0 10px;
+  border-radius: 8px;
+  height: 370px;
+}
+.contenedor_tarjeta img {
+  padding-top: 40px;
+}
+.contenido_servicio {
+  text-align: left;
+  margin-left: 20px;
+}
+.contenido_servicio h3 {
+  color: #12182d;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.contenido_servicio a {
+  color: #1e284b;
+  text-decoration: none;
+  font-size: 16px;
+  border-bottom: 2px solid #ff6000;
+  padding-bottom: 4px;
+}
+.contenedor_marquee {
+  width: 1200px;
+  margin: auto;
+  text-align: center;
+  background-color: #3d70f4;
+  height: 305px;
+}
+.caja1 {
+  display: grid;
+  place-items: center; /* centra horizontal y vertical */
+  padding: 20px;
+}
+.caja1 img {
+  display: inline-block;
+  margin-right: 20px;
+  height: auto;
+}
+.contenedor_about {
+  width: 1200px;
+  text-align: center;
+  margin: auto;
+}
+.about_texto {
+  width: 550px;
+  vertical-align: middle;
+  display: inline-block;
+  text-align: left;
+  margin-right: 20px;
+}
+
+.about_icono {
+  display: flex;
+  gap: 20px;
+}
+.icono {
+  display: flex;
+  align-items: center;
+}
+.icono img {
+  width: 50px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.contenedor_precios {
+  width: 1200px;
+  text-align: center;
+  margin: auto;
+  background-color: #2db7f4;
+}
+
+.contenedor_tarjeta1 {
+  width: 250px;
+  vertical-align: top;
+  display: inline-block;
+  margin: 0 20px;
+  border-radius: 8px;
+  background-color: white;
+}
+.parrafo6 {
+  background-color: #e2eaf3;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.parrafo7 {
+  color: #242424;
+  padding: 10px;
+}
+.parrafo8 {
+  padding: 10px;
+}
+.parrafo9 {
+  padding: 10px;
+  color: #ff4e00;
+  font-size: 20px;
+  font-weight: bold;
+}
+.titulosecundario3 {
+  color: white;
+  font-size: 40px;
+}
+.contenedor_get {
+  width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.contenedor_contact {
+  width: 560px;
+  vertical-align: top;
+  display: inline-block;
+  padding: 10px;
+  text-align: left;
+}
+.linea_contacto {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.icono_contacto {
+  width: 45px;
+  object-fit: contain;
+}
+
+.contenedor_contact img {
+  width: 45px;
+  margin-right: 5px;
+}
+
+.contenedor_contactanos {
+  width: 550px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: right;
+  padding: 10px;
+}
+.contenedor_contactanos input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  border-radius: 30px;
+}
+.contenedor_contactanos textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  height: 100px;
+  font-family: Helvetica;
+  overflow: hidden; /* Oculta las barras de scroll */
+  resize: none;
+  border-radius: 30px;
+}
+.contenedor_contactanos button {
+  background-color: #ff4e00;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  border-radius: 30px;
+  padding: 15px 70px; /* Más padding horizontal para ancho, padding vertical controlado */
+  width: auto; /* Para que el ancho dependa del contenido y padding */
+  font-size: 16px; /* Texto más grande */
+  cursor: pointer;
+  border: 1px solid #ff4e00;
+}
+.tabla {
+  width: 1100px;
+  margin: auto;
+  border: 2px #333 solid;
+  text-align: center;
+  border-spacing: 5px;
+}
+.tabla th {
+  background-color: #ff6000;
+  padding: 10px;
+  font-size: 20px;
+  border: 2px #333 solid;
+}
+.tabla td {
+  border: 2px #333 solid;
+  font-size: 20px;
+  padding: 10px;
+  font-weight: bold;
+}
+.fondogris {
+  background-color: #ececec;
+}
+.contenedor_final {
+  width: 1200px;
+  text-align: center;
+  margin: auto;
+  background-color: #242424;
+}
+
+.final {
+  display: flex;
+  justify-content: center; /* centra todos en línea horizontal */
+  align-items: center; /* alinea verticalmente */
+  gap: 10px; /* espacio uniforme entre cada ícono y texto */
+  flex-wrap: nowrap; /* evita que se rompan a la siguiente línea */
+}
+
+.icono_contacto1 {
+  width: 28px;
+  height: 28px;
+}
+.parrafo5 {
+  color: white;
+  margin-right: 60px;
+}
+
+.contenedor_wahhab {
+  width: 900px;
+  text-align: left;
+  vertical-align: top;
+  display: inline-block;
+  border: 2px white solid;
+  margin-left: 20px;
+}
+.titulosecundario2 {
+  color: white;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.parrafo4 {
+  color: white;
+}
+.contenedor_redes {
+  width: 200px;
+  text-align: left;
+  vertical-align: top;
+  display: inline-block;
+  border: 2px white solid;
+}
+.hr_verde {
+  width: 50px; /* ancho de la línea */
+  height: 5px; /* grosor de la línea */
+  background-color: #22bc3c; /* color naranja */
+  border: none;
+  margin: auto;
+}
+
+.hr_blanco {
+  height: 2px; /* grosor de la línea */
+  background-color: white; /* color naranja */
+  border: none;
+  margin: auto;
+}
+
+.icono_redes img {
+  width: 40px; /* tamaño pequeño deseado */
+  height: auto; /* para mantener proporción */
+}
+
+.contenedor_nombre {
+  width: 1200px;
+  text-align: center;
+  margin: auto;
+  background-color: #303030;
+}
+
+.contenedor_nombre p {
+  color: white;
+  font-weight: bold;
+  padding-bottom: 10px;
+}
